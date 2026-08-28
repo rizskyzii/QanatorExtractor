@@ -1,2 +1,5 @@
-# QanatorExtractor
-Qanator Recent Domain Extractor is a lightweight Python 2.7 tool that automatically fetches recent Qanator domain data, extracts unique domains, saves results to randomly named TXT files, and retries failed connections. Built by Rizskyzii
+**Qanator Recent Domain Extractor** adalah utilitas berbasis Python 2.7 yang dirancang untuk mengambil dan mengekstrak data domain dari halaman Qanator secara otomatis. Tool ini melakukan parsing terhadap sumber data, mengidentifikasi domain yang sesuai, membersihkan format hasil, serta menghilangkan duplikasi agar data yang disimpan tetap terstruktur dan mudah digunakan.
+
+Tool ini mendukung proses pengambilan data secara berkala dengan interval yang dapat dikonfigurasi. Setiap hasil ekstraksi disimpan secara otomatis ke dalam file `.txt` dengan nama file acak, dilengkapi sistem timeout, retry otomatis, logging aktivitas, penanganan HTTP error, connection error, serta mekanisme pemulihan ketika terjadi gangguan selama proses berjalan.
+
+**Qanator Recent Domain Extractor** dikembangkan oleh **Rizskyzii** sebagai utilitas ringan dengan fokus pada otomatisasi, stabilitas, dan kemudahan penggunaan melalui command line. Struktur program dibuat sederhana agar mudah dikonfigurasi dan dikembangkan lebih lanjut untuk kebutuhan monitoring serta pengolahan data domain yang dilakukan secara sah dan berizin.
